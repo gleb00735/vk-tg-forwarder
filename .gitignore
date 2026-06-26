@@ -1,0 +1,12 @@
+# Environment variables (contains private tokens!)
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs and editors
+.vscode/
+.idea/
